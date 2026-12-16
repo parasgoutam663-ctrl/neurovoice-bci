@@ -1,8 +1,8 @@
-fastapi==
-uvicorn==
-python-multipart==
-numpy==
-scipy==
-scikit-learn==
-joblib==
-mne==
+fastapi
+uvicorn
+python-multipart
+numpy
+scipy
+scikit-learn
+joblib
+mne
